@@ -1,0 +1,1 @@
+check --spec golden/edge/spec.json --label golden/edge/edge.elements.json --record golden/edge/edge.record.json --format json --tol-mm 0.5

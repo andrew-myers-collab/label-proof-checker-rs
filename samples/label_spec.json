@@ -1,0 +1,68 @@
+{
+  "spec_id": "DEMO-LBL-01",
+  "width_mm": 100,
+  "height_mm": 60,
+  "dpi": 300,
+  "fields": [
+    {
+      "id": "item",
+      "kind": "text",
+      "match": "^REF\\s+(\\S+)$",
+      "record_key": "item_no",
+      "required": true,
+      "region": [
+        5,
+        5,
+        40,
+        8
+      ],
+      "min_height_mm": 2.0
+    },
+    {
+      "id": "lot",
+      "kind": "text",
+      "match": "^LOT\\s+(\\S+)$",
+      "record_key": "lot",
+      "required": true,
+      "region": [
+        5,
+        15,
+        40,
+        8
+      ],
+      "min_height_mm": 2.0
+    },
+    {
+      "id": "barcode",
+      "kind": "barcode",
+      "format": "DataMatrix",
+      "gs1": true,
+      "required": true,
+      "region": [
+        55,
+        5,
+        40,
+        40
+      ],
+      "ai_record_keys": {
+        "01": "gtin",
+        "10": "lot",
+        "17": "expiry"
+      }
+    },
+    {
+      "id": "hri",
+      "kind": "text",
+      "match": "^(\\(01\\).+)$",
+      "hri_for": "barcode",
+      "required": true,
+      "region": [
+        55,
+        47,
+        40,
+        6
+      ],
+      "min_height_mm": 2.0
+    }
+  ]
+}

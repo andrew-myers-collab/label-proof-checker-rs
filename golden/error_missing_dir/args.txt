@@ -1,0 +1,1 @@
+batch --spec samples/label_spec.json --dir golden/nope

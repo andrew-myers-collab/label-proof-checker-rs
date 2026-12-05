@@ -1,0 +1,1 @@
+check --spec samples/label_spec.json --label samples/good.elements.json --bogus

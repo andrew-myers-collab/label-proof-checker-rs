@@ -1,0 +1,1 @@
+check --spec samples/label_spec.json --label golden/edge/image_flag.elements.json --record samples/good.record.json --format json

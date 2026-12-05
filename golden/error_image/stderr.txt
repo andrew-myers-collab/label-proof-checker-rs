@@ -1,0 +1,1 @@
+error: image input needs Pillow and zxing-cpp (pip install -r requirements-images.txt)

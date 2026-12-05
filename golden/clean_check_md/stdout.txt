@@ -1,0 +1,11 @@
+# Label proof check
+
+Spec: DEMO-LBL-01
+
+## samples/good.elements.json
+
+no differences found
+
+Checked 1 label(s): 0 ERROR, 0 WARN
+
+This report lists differences only. It does not grade barcode print quality and makes no compliance claim.

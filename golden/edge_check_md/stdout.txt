@@ -1,0 +1,27 @@
+# Label proof check
+
+Spec: DEMO-EDGE-É1
+
+## golden/edge/edge.elements.json
+
+| Rule | Severity | Field | Message |
+| --- | --- | --- | --- |
+| LBL002 | ERROR | barcode | AI 10: record has A123, barcode has ABCDEFGHIJKLMNOPQRSTUV |
+| LBL002 | ERROR | barcode | AI 21: record has 1.5, barcode has SN1 |
+| LBL002 | ERROR | barcode | record has no key gtin for AI 01 |
+| LBL002 | ERROR | lot | record has A123, label has A123-ÄÖ\|X |
+| LBL002 | ERROR | note | record has NOTE 2, label has NOTE 1 |
+| LBL003 | ERROR | item | element bbox [5, 5, 40.75, 1.95] is outside region [5, 5, 40, 8] (tolerance 0.5 mm) |
+| LBL003 | ERROR | lot | element bbox [5, 6.25, 36, 4] is outside region [5, 15, 40, 8] (tolerance 0.5 mm) |
+| LBL006 | WARN | - | barcode '(02)12345678901234(11)990231' at [20, 45, 10, 10.5] belongs to no spec field |
+| LBL006 | WARN | - | barcode 'it\'s "x"\ttab' at [5, 45, 10, 10] belongs to no spec field |
+| LBL007 | ERROR | hri | text differs from the data in barcode field barcode |
+| LBL008 | WARN | item/lot | elements overlap by 36.0 x 0.7 mm |
+| LBL009 | ERROR | item | text height 1.95 mm is below the minimum 2.0 mm |
+| LBL010 | ERROR | label | label is 102.0 x 60.5 mm, spec is 100 x 60 mm |
+| LBL011 | ERROR | barcode | AI 17 value 260229 is not a real date |
+| LBL013 | ERROR | barcode | AI 10 is 22 characters, the limit is 20 |
+
+Checked 1 label(s): 12 ERROR, 3 WARN
+
+This report lists differences only. It does not grade barcode print quality and makes no compliance claim.

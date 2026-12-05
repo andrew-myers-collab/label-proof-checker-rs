@@ -1,0 +1,30 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      # GitHub-hosted runners ship with rustup; make sure stable is current.
+      - name: Set up Rust
+        run: rustup update stable && rustup default stable
+      - name: Build
+        run: cargo build --verbose
+      - name: Test
+        run: cargo test --verbose
+      # The sample labels have planted defects, so the demo exits 1 by design.
+      - name: Run demo
+        shell: bash
+        run: |
+          code=0
+          cargo run --quiet -- demo || code=$?
+          echo "demo exit code: $code"
+          test "$code" -eq 1

@@ -1,0 +1,1 @@
+check --spec samples/label_spec.json --label golden/errors/bad_value.elements.json

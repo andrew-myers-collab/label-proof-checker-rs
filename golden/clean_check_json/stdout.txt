@@ -1,0 +1,7 @@
+{
+  "spec_id": "DEMO-LBL-01",
+  "checked": 1,
+  "errors": 0,
+  "warnings": 0,
+  "findings": []
+}

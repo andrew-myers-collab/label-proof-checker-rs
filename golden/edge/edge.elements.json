@@ -1,0 +1,15 @@
+{
+  "width_mm": 102,
+  "height_mm": 60.5,
+  "elements": [
+    {"type": "text", "text": "  REF \t DEMO-1001 ", "bbox_mm": [5, 5, 40.75, 1.95]},
+    {"type": "text", "text": "LOT A123-ÄÖ|X", "bbox_mm": [5, 6.25, 36, 4]},
+    {"type": "barcode", "format": "datamatrix",
+     "text": "(01)10614141000019(17)260229(10)ABCDEFGHIJKLMNOPQRSTUV(21)SN1",
+     "bbox_mm": [55, 5, 30, 30]},
+    {"type": "text", "text": "(01) 10614141000019 (17) 260229", "bbox_mm": [55, 47, 40, 4]},
+    {"type": "text", "text": "NOTE 1", "bbox_mm": [5, 25, 36, 4]},
+    {"type": "barcode", "text": "it's \"x\"\ttab", "bbox_mm": [5, 45, 10, 10]},
+    {"type": "barcode", "format": "Code128", "text": "(02)12345678901234(11)990231", "bbox_mm": [20, 45, 10, 10.5]}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "width_mm": 100,
+  "height_mm": 60,
+  "image": true,
+  "elements": [
+    {"type": "barcode", "format": "QRCode", "text": "(01)10614141000019(17)261200(10)A123", "bbox_mm": [55.5, 5.5, 30, 30]},
+    {"type": "text", "text": "LOT WRONG", "bbox_mm": [5, 15, 36, 4]}
+  ]
+}

@@ -1,0 +1,12 @@
+images skipped: dependencies not installed
+bad_lbl001.elements.json: LBL001 ERROR lot: no text element matches this field
+bad_lbl002.elements.json: LBL002 ERROR lot: record has A123, label has A124
+bad_lbl003.elements.json: LBL003 ERROR item: element bbox [12, 5, 36, 4] is outside region [5, 5, 40, 8] (tolerance 2.0 mm)
+bad_lbl004.elements.json: LBL004 ERROR barcode: barcode type is QRCode, spec needs DataMatrix
+bad_lbl005.elements.json: LBL005 ERROR barcode: AI 01 value 10614141000018 is not 14 digits with a correct check digit
+bad_lbl007.elements.json: LBL007 ERROR hri: text differs from the data in barcode field barcode
+bad_lbl009.elements.json: LBL009 ERROR item: text height 1.5 mm is below the minimum 2.0 mm
+bad_lbl011.elements.json: LBL011 ERROR barcode: AI 17 value 261331 is not a real date
+extra_barcode.elements.json: LBL006 WARN -: barcode '(01)10614141000019' at [5, 30, 15, 15] belongs to no spec field
+overlap.elements.json: LBL008 WARN item/lot: elements overlap by 36.0 x 1.0 mm
+Checked 11 label(s): 8 ERROR, 2 WARN

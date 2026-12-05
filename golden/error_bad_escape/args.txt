@@ -1,0 +1,1 @@
+check --spec golden/errors/bad_escape_spec.json --label samples/good.elements.json

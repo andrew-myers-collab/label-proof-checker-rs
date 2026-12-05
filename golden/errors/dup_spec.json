@@ -1,0 +1,5 @@
+{"spec_id": "DEMO-DUP", "width_mm": 100, "height_mm": 60, "dpi": 300,
+ "fields": [
+  {"id": "item", "kind": "text", "match": "^REF\\s+(\\S+)$", "region": [5, 5, 40, 8]},
+  {"id": "item", "kind": "text", "match": "^LOT\\s+(\\S+)$", "region": [5, 15, 40, 8]}
+ ]}

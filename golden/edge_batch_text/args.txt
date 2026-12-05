@@ -1,0 +1,1 @@
+batch --spec golden/edge/spec.json --dir golden/edge --tol-mm 1

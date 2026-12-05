@@ -1,0 +1,78 @@
+{
+  "spec_id": "DEMO-LBL-01",
+  "checked": 11,
+  "errors": 8,
+  "warnings": 2,
+  "findings": [
+    {
+      "file": "bad_lbl001.elements.json",
+      "rule": "LBL001",
+      "severity": "ERROR",
+      "field": "lot",
+      "message": "no text element matches this field"
+    },
+    {
+      "file": "bad_lbl002.elements.json",
+      "rule": "LBL002",
+      "severity": "ERROR",
+      "field": "lot",
+      "message": "record has A123, label has A124"
+    },
+    {
+      "file": "bad_lbl003.elements.json",
+      "rule": "LBL003",
+      "severity": "ERROR",
+      "field": "item",
+      "message": "element bbox [12, 5, 36, 4] is outside region [5, 5, 40, 8] (tolerance 2.0 mm)"
+    },
+    {
+      "file": "bad_lbl004.elements.json",
+      "rule": "LBL004",
+      "severity": "ERROR",
+      "field": "barcode",
+      "message": "barcode type is QRCode, spec needs DataMatrix"
+    },
+    {
+      "file": "bad_lbl005.elements.json",
+      "rule": "LBL005",
+      "severity": "ERROR",
+      "field": "barcode",
+      "message": "AI 01 value 10614141000018 is not 14 digits with a correct check digit"
+    },
+    {
+      "file": "bad_lbl007.elements.json",
+      "rule": "LBL007",
+      "severity": "ERROR",
+      "field": "hri",
+      "message": "text differs from the data in barcode field barcode"
+    },
+    {
+      "file": "bad_lbl009.elements.json",
+      "rule": "LBL009",
+      "severity": "ERROR",
+      "field": "item",
+      "message": "text height 1.5 mm is below the minimum 2.0 mm"
+    },
+    {
+      "file": "bad_lbl011.elements.json",
+      "rule": "LBL011",
+      "severity": "ERROR",
+      "field": "barcode",
+      "message": "AI 17 value 261331 is not a real date"
+    },
+    {
+      "file": "extra_barcode.elements.json",
+      "rule": "LBL006",
+      "severity": "WARN",
+      "field": "-",
+      "message": "barcode '(01)10614141000019' at [5, 30, 15, 15] belongs to no spec field"
+    },
+    {
+      "file": "overlap.elements.json",
+      "rule": "LBL008",
+      "severity": "WARN",
+      "field": "item/lot",
+      "message": "elements overlap by 36.0 x 1.0 mm"
+    }
+  ]
+}

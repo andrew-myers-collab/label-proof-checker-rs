@@ -1,0 +1,24 @@
+clean_check_json|check --spec samples/label_spec.json --label samples/good.elements.json --record samples/good.record.json --format json
+clean_check_text|check --spec samples/label_spec.json --label samples/good.elements.json --record samples/good.record.json
+clean_check_md|check --spec samples/label_spec.json --label samples/good.elements.json --record samples/good.record.json --format md
+defects_batch_json|batch --spec samples/label_spec.json --dir samples --format json
+defects_batch_text|batch --spec samples/label_spec.json --dir samples
+defects_batch_md|batch --spec samples/label_spec.json --dir samples --format md
+defect_check_md|check --spec samples/label_spec.json --label samples/bad_lbl004.elements.json --record samples/bad_lbl004.record.json --format md
+edge_check_json|check --spec golden/edge/spec.json --label golden/edge/edge.elements.json --record golden/edge/edge.record.json --format json --tol-mm 0.5
+edge_check_md|check --spec golden/edge/spec.json --label golden/edge/edge.elements.json --record golden/edge/edge.record.json --format md --tol-mm=0.5
+edge_batch_text|batch --spec golden/edge/spec.json --dir golden/edge --tol-mm 1
+edge_image_flag_json|check --spec samples/label_spec.json --label golden/edge/image_flag.elements.json --record samples/good.record.json --format json
+edge_record_dir_json|batch --spec samples/label_spec.json --dir golden/edge --record-dir samples --format json
+error_dup_spec|check --spec golden/edge/dup_spec.json --label samples/good.elements.json
+error_dup_spec|check --spec golden/errors/dup_spec.json --label samples/good.elements.json
+error_bad_regex|check --spec golden/errors/bad_regex_spec.json --label samples/good.elements.json
+error_bad_escape|check --spec golden/errors/bad_escape_spec.json --label samples/good.elements.json
+error_missing_label|check --spec samples/label_spec.json --label golden/errors/missing.elements.json
+error_empty_label|check --spec samples/label_spec.json --label golden/errors/empty.elements.json
+error_bad_value|check --spec samples/label_spec.json --label golden/errors/bad_value.elements.json
+error_image|check --spec samples/label_spec.json --label golden/errors/fake.png
+error_bad_option|check --spec samples/label_spec.json --label samples/good.elements.json --bogus
+error_bad_float|check --spec samples/label_spec.json --label samples/good.elements.json --tol-mm x
+error_no_command|
+error_missing_dir|batch --spec samples/label_spec.json --dir golden/nope

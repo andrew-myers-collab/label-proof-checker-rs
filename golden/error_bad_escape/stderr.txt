@@ -1,0 +1,1 @@
+error: bad JSON in golden/errors/bad_escape_spec.json: Invalid \escape: line 3 column 48 (char 130)

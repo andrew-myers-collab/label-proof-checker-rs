@@ -1,0 +1,17 @@
+edge.elements.json: LBL002 ERROR barcode: AI 10: record has A123, barcode has ABCDEFGHIJKLMNOPQRSTUV
+edge.elements.json: LBL002 ERROR barcode: AI 21: record has 1.5, barcode has SN1
+edge.elements.json: LBL002 ERROR barcode: record has no key gtin for AI 01
+edge.elements.json: LBL002 ERROR lot: record has A123, label has A123-ÄÖ|X
+edge.elements.json: LBL002 ERROR note: record has NOTE 2, label has NOTE 1
+edge.elements.json: LBL003 ERROR lot: element bbox [5, 6.25, 36, 4] is outside region [5, 15, 40, 8] (tolerance 1.0 mm)
+edge.elements.json: LBL006 WARN -: barcode '(02)12345678901234(11)990231' at [20, 45, 10, 10.5] belongs to no spec field
+edge.elements.json: LBL006 WARN -: barcode 'it\'s "x"\ttab' at [5, 45, 10, 10] belongs to no spec field
+edge.elements.json: LBL007 ERROR hri: text differs from the data in barcode field barcode
+edge.elements.json: LBL008 WARN item/lot: elements overlap by 36.0 x 0.7 mm
+edge.elements.json: LBL009 ERROR item: text height 1.95 mm is below the minimum 2.0 mm
+edge.elements.json: LBL010 ERROR label: label is 102.0 x 60.5 mm, spec is 100 x 60 mm
+edge.elements.json: LBL011 ERROR barcode: AI 17 value 260229 is not a real date
+edge.elements.json: LBL013 ERROR barcode: AI 10 is 22 characters, the limit is 20
+image_flag.elements.json: LBL004 ERROR barcode: barcode type is QRCode, spec needs DataMatrix
+image_flag.elements.json: LBL012 INFO -: Text fields in an image are not checked (no OCR ran).
+Checked 2 label(s): 12 ERROR, 3 WARN

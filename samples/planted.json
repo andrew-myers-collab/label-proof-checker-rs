@@ -1,0 +1,33 @@
+{
+  "good.elements.json": [],
+  "bad_lbl001.elements.json": [
+    "LBL001"
+  ],
+  "bad_lbl002.elements.json": [
+    "LBL002"
+  ],
+  "bad_lbl003.elements.json": [
+    "LBL003"
+  ],
+  "bad_lbl004.elements.json": [
+    "LBL004"
+  ],
+  "bad_lbl005.elements.json": [
+    "LBL005"
+  ],
+  "extra_barcode.elements.json": [
+    "LBL006"
+  ],
+  "bad_lbl007.elements.json": [
+    "LBL007"
+  ],
+  "overlap.elements.json": [
+    "LBL008"
+  ],
+  "bad_lbl009.elements.json": [
+    "LBL009"
+  ],
+  "bad_lbl011.elements.json": [
+    "LBL011"
+  ]
+}

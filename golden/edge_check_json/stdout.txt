@@ -1,0 +1,113 @@
+{
+  "spec_id": "DEMO-EDGE-\u00c91",
+  "checked": 1,
+  "errors": 12,
+  "warnings": 3,
+  "findings": [
+    {
+      "file": "golden/edge/edge.elements.json",
+      "rule": "LBL002",
+      "severity": "ERROR",
+      "field": "barcode",
+      "message": "AI 10: record has A123, barcode has ABCDEFGHIJKLMNOPQRSTUV"
+    },
+    {
+      "file": "golden/edge/edge.elements.json",
+      "rule": "LBL002",
+      "severity": "ERROR",
+      "field": "barcode",
+      "message": "AI 21: record has 1.5, barcode has SN1"
+    },
+    {
+      "file": "golden/edge/edge.elements.json",
+      "rule": "LBL002",
+      "severity": "ERROR",
+      "field": "barcode",
+      "message": "record has no key gtin for AI 01"
+    },
+    {
+      "file": "golden/edge/edge.elements.json",
+      "rule": "LBL002",
+      "severity": "ERROR",
+      "field": "lot",
+      "message": "record has A123, label has A123-\u00c4\u00d6|X"
+    },
+    {
+      "file": "golden/edge/edge.elements.json",
+      "rule": "LBL002",
+      "severity": "ERROR",
+      "field": "note",
+      "message": "record has NOTE 2, label has NOTE 1"
+    },
+    {
+      "file": "golden/edge/edge.elements.json",
+      "rule": "LBL003",
+      "severity": "ERROR",
+      "field": "item",
+      "message": "element bbox [5, 5, 40.75, 1.95] is outside region [5, 5, 40, 8] (tolerance 0.5 mm)"
+    },
+    {
+      "file": "golden/edge/edge.elements.json",
+      "rule": "LBL003",
+      "severity": "ERROR",
+      "field": "lot",
+      "message": "element bbox [5, 6.25, 36, 4] is outside region [5, 15, 40, 8] (tolerance 0.5 mm)"
+    },
+    {
+      "file": "golden/edge/edge.elements.json",
+      "rule": "LBL006",
+      "severity": "WARN",
+      "field": "-",
+      "message": "barcode '(02)12345678901234(11)990231' at [20, 45, 10, 10.5] belongs to no spec field"
+    },
+    {
+      "file": "golden/edge/edge.elements.json",
+      "rule": "LBL006",
+      "severity": "WARN",
+      "field": "-",
+      "message": "barcode 'it\\'s \"x\"\\ttab' at [5, 45, 10, 10] belongs to no spec field"
+    },
+    {
+      "file": "golden/edge/edge.elements.json",
+      "rule": "LBL007",
+      "severity": "ERROR",
+      "field": "hri",
+      "message": "text differs from the data in barcode field barcode"
+    },
+    {
+      "file": "golden/edge/edge.elements.json",
+      "rule": "LBL008",
+      "severity": "WARN",
+      "field": "item/lot",
+      "message": "elements overlap by 36.0 x 0.7 mm"
+    },
+    {
+      "file": "golden/edge/edge.elements.json",
+      "rule": "LBL009",
+      "severity": "ERROR",
+      "field": "item",
+      "message": "text height 1.95 mm is below the minimum 2.0 mm"
+    },
+    {
+      "file": "golden/edge/edge.elements.json",
+      "rule": "LBL010",
+      "severity": "ERROR",
+      "field": "label",
+      "message": "label is 102.0 x 60.5 mm, spec is 100 x 60 mm"
+    },
+    {
+      "file": "golden/edge/edge.elements.json",
+      "rule": "LBL011",
+      "severity": "ERROR",
+      "field": "barcode",
+      "message": "AI 17 value 260229 is not a real date"
+    },
+    {
+      "file": "golden/edge/edge.elements.json",
+      "rule": "LBL013",
+      "severity": "ERROR",
+      "field": "barcode",
+      "message": "AI 10 is 22 characters, the limit is 20"
+    }
+  ]
+}

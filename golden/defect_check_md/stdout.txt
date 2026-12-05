@@ -1,0 +1,13 @@
+# Label proof check
+
+Spec: DEMO-LBL-01
+
+## samples/bad_lbl004.elements.json
+
+| Rule | Severity | Field | Message |
+| --- | --- | --- | --- |
+| LBL004 | ERROR | barcode | barcode type is QRCode, spec needs DataMatrix |
+
+Checked 1 label(s): 1 ERROR, 0 WARN
+
+This report lists differences only. It does not grade barcode print quality and makes no compliance claim.

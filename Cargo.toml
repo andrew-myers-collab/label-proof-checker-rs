@@ -1,0 +1,14 @@
+[package]
+name = "label-proof-checker-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Compare a label element list with a JSON label spec and a data record (Rust port of label-proof-checker)."
+license = "MIT"
+publish = false
+
+[[bin]]
+name = "lpc"
+path = "src/main.rs"
+
+[dependencies]
+regex = "=1.11.1"

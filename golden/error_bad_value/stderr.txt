@@ -1,0 +1,1 @@
+error: golden/errors/bad_value.elements.json: needs width_mm, height_mm and an elements list

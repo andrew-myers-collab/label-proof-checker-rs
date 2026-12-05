@@ -1,0 +1,4 @@
+{"spec_id": "DEMO-BADRE", "width_mm": 100, "height_mm": 60, "dpi": 300,
+ "fields": [
+  {"id": "item", "kind": "text", "match": "(unclosed", "region": [5, 5, 40, 8]}
+ ]}
