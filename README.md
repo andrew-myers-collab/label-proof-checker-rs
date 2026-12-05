@@ -1,5 +1,7 @@
 # label-proof-checker-rs
 
+[![ci](https://github.com/andrew-myers-collab/label-proof-checker-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/label-proof-checker-rs/actions/workflows/ci.yml)
+
 A Rust port of the Python tool `label-proof-checker`, with the same rules, rule IDs, messages, report formats, and exit codes.
 
 ## Problem
