@@ -176,7 +176,7 @@ fn matching_nearest_candidate_and_claimed_once() {
     let extra = r#"[55, 47, 40, 4]}, {"type": "text", "text": "LOT ZZZ", "bbox_mm": [5, 40, 36, 4]}"#;
     assert!(run_with("[55, 47, 40, 4]}", extra, true, 2.0).is_empty());
     // whitespace is collapsed before the match
-    assert!(run_with("LOT A123", "  LOT \t A123  ", true, 2.0).is_empty());
+    assert!(run_with("LOT A123", "  LOT \\t A123  ", true, 2.0).is_empty());
 }
 
 #[test]
